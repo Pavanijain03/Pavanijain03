@@ -71,7 +71,7 @@
 - Contribute to course design, helping shape assignments and course materials
 
 ### 📌 AI Engineer Intern (May 2026 – Aug 2026)
-*[Thinqr](https://thinqr.io/) – AI-native technical interview platform | Texas, USA (Remote)*
+*[Thinqr](https://thinqr.io/) – AI-native technical interview platform | Austin, TX*
 - Architected the **AI orchestration layer** (Python, LangChain, LangGraph, OpenAI/Anthropic APIs) powering **5+ multi-agent, multi-turn interview workflows** with stateful agent graphs, **8+ tool-calling nodes**, and structured output parsing across **3 seniority tiers and 4 role families**
 - Built an **LLM-as-judge evaluation pipeline** scoring **6 competency dimensions** over **50+ behavioral signals per session** with prompt-engineered guardrails, hallucination checks, and chain-of-thought traces — producing reproducible, auditable scorecards
 - Developed a production **RAG pipeline** (FAISS, pgvector, sentence-transformers, hybrid retrieval) over **100+ scenarios** at **~90% top-5 accuracy**; integrated with Dockerized Linux workspaces on AWS (EC2, Bedrock) and FastAPI microservices — cutting session spin-up from **~2 min to ~25 sec**, P95 LLM latency to **~1.8 sec**
