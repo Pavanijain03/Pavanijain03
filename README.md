@@ -98,7 +98,11 @@
 
 ## 💼 Experience
 
-### 📌 Graduate Teaching Assistant – Information Retrieval (Sep 2026 – Present)
+### 📌 AI Research Scientist (Co-op) – Incoming (Jan 2027 – Aug 2027)
+*Mass General Hospital × Harvard University | Boston, MA*
+- Incoming co-op starting January 2027
+
+### 📌 Graduate Teaching Assistant – Information Retrieval (Sep 2026 – Dec 2026)
 *Northeastern University | Boston, MA*
 - Support a **100+ student** cohort in Information Retrieval through grading, assignment support, and weekly office hours
 - Contribute to course design, helping shape assignments and course materials
