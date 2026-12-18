@@ -100,7 +100,8 @@
 
 ### 📌 AI Research Scientist (Co-op) – Incoming (Jan 2027 – Aug 2027)
 *Mass General Hospital × Harvard University | Boston, MA*
-- Incoming co-op starting January 2027
+- Will research with **Dr. Madan Rehani** in **MGH Radiology** on how AI and data science can strengthen **radiation protection in medical imaging** (CT, breast imaging, fluoroscopy-guided procedures, PET/CT)
+- Work will include estimating **patient radiation dose** from X-ray and nuclear imaging exams, assessing **radiation risk**, and evaluating **image quality**
 
 ### 📌 Graduate Teaching Assistant – Information Retrieval (Sep 2026 – Dec 2026)
 *Northeastern University | Boston, MA*
