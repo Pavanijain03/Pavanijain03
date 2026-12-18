@@ -32,34 +32,67 @@
 ### 🤖 LLMs & Agentic AI
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6C3FC5?style=flat)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat&logo=crewai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_(Model_Context_Protocol)-555555?style=flat&logo=modelcontextprotocol&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
 ![Anthropic API](https://img.shields.io/badge/Anthropic_API-D97757?style=flat&logo=anthropic&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/RAG-darkgreen)
-![Multi--Agent Workflows](https://img.shields.io/badge/Multi--Agent_Workflows-darkred)
-![LLM Evaluation](https://img.shields.io/badge/LLM--as--Judge_Evaluation-1f5fb2)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-green)
+![Multi-Agent Workflows](https://img.shields.io/badge/Multi--Agent_Workflows-darkred?style=flat)
+![Tool Calling](https://img.shields.io/badge/Tool_%2F_Function_Calling-8B0000?style=flat)
+![Structured Outputs](https://img.shields.io/badge/Structured_Outputs_(Pydantic)-E92063?style=flat&logo=pydantic&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-green?style=flat)
+![Guardrails](https://img.shields.io/badge/Guardrails_%26_Hallucination_Checks-2F4F4F?style=flat)
+
+### 🔧 Fine-Tuning & Model Serving
+![HuggingFace](https://img.shields.io/badge/HuggingFace_Transformers-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![LoRA / PEFT](https://img.shields.io/badge/LoRA_%2F_PEFT-FF6F00?style=flat)
+![BERT Fine-Tuning](https://img.shields.io/badge/BERT_%2F_BioBERT_Fine--Tuning-4B0082?style=flat)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat&logo=vllm&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-555555?style=flat&logo=ollama&logoColor=white)
+![Distributed Training](https://img.shields.io/badge/Distributed_Training_(Multi--GPU)-76B900?style=flat&logo=nvidia&logoColor=white)
+
+### 🔎 Retrieval & Vector Databases
+![RAG](https://img.shields.io/badge/RAG-darkgreen?style=flat)
+![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-FFB000?style=flat)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-006400?style=flat)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat&logo=meta&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-555555?style=flat)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat)
+
+### 📊 LLM Evaluation & Observability
+![LLM Evaluation](https://img.shields.io/badge/LLM--as--Judge_Evaluation-1f5fb2?style=flat)
+![RAGAS](https://img.shields.io/badge/RAGAS-5A2D82?style=flat)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
 ### 🧠 Machine Learning & Deep Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-ff6f00?style=flat&logo=tensorflow&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/scikit--learn-f7931e?style=flat&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-purple)
-![Anomaly Detection](https://img.shields.io/badge/Anomaly_Detection-brown)
+![NLP](https://img.shields.io/badge/NLP-purple?style=flat)
+![Anomaly Detection](https://img.shields.io/badge/Anomaly_Detection-brown?style=flat)
 
-### 🗄️ Data, Infra & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat&logo=meta&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+### ☁️ MLOps & Cloud
+![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat&logo=weightsandbiases&logoColor=black)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS_(EC2,_Bedrock)-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![GCP Vertex AI](https://img.shields.io/badge/GCP_Vertex_AI-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat)
+
+### 🗄️ Data & Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-e97627?style=flat&logo=tableau&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-f05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 ---
 
