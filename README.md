@@ -6,8 +6,7 @@
   <p>
     Welcome to my GitHub profile! <br/>
     I'm <b>Pavani Jain</b>, a Master's student in Artificial Intelligence at Northeastern University <br/>
-    and a Graduate Teaching Assistant for Information Retrieval. I build agentic AI, RAG, and LLM-evaluation systems — <br/>
-    most recently in production as an AI Engineer Intern at <b><a href="https://thinqr.io/">Thinqr</a></b>. <br/>
+    and a Graduate Teaching Assistant for Information Retrieval. I build agentic AI, RAG, and LLM-evaluation systems. <br/>
     In January 2027, I join <b>MGH Radiology (Mass General Hospital × Harvard University)</b> as an AI Research Scientist co-op, <br/>
     applying AI and data science to radiation protection in medical imaging.
   </p>
